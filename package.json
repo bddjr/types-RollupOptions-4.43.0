@@ -1,0 +1,28 @@
+{
+	"name": "@bddjr/types-rollupoptions-4.43.0",
+	"version": "4.43.0",
+	"authors": [
+		"bddjr",
+		"Rich Harris"
+	],
+	"license": "MIT",
+	"types": "RollupOptions.d.ts",
+	"files": [
+		"RollupOptions.d.ts"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bddjr/types-RollupOptions-4.43.0.git"
+	},
+	"scripts": {
+		"build": "rollup --config rollup.config.js"
+	},
+	"dependencies": {
+		"@types/estree": "1.0.7"
+	},
+	"devDependencies": {
+		"@types/node": "^24.12.2",
+		"rollup": "4.43.0",
+		"rollup-plugin-dts": "6.4.1"
+	}
+}
